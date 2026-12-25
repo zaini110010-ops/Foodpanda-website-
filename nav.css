@@ -1,0 +1,46 @@
+/* Shared navigation bar styling for all pages */
+header.site {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: linear-gradient(120deg, #ffffff 0%, #fff0f6 60%, #ffd7e8 100%);
+  border-bottom: 0;
+  padding: 0.7rem 1.5rem;
+  box-shadow: 0 6px 20px rgba(94, 16, 56, 0.18);
+}
+header.site::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #ff4fa3, #d70a70, #171717);
+}
+header.site .brand { transition: transform 0.2s ease; }
+header.site .brand:hover { transform: scale(1.04); }
+header.site .brand img { filter: drop-shadow(0 3px 6px rgba(215, 10, 112, 0.35)); }
+header.site nav ul { gap: 0.45rem; }
+header.site nav a {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  color: #171717;
+  font-weight: 600;
+  font-size: 0.97rem;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+header.site nav a:hover {
+  background: #171717;
+  color: #ffffff;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+header.site nav a[aria-current="page"] {
+  background: linear-gradient(135deg, #ff4fa3, #d70a70);
+  color: #ffffff;
+  box-shadow: 0 6px 14px rgba(215, 10, 112, 0.4);
+}
+@media (max-width: 760px) {
+  header.site { padding: 0.6rem 1rem; }
+  header.site nav ul { gap: 0.3rem; }
+  header.site nav a { padding: 0.35rem 0.6rem; font-size: 0.9rem; }
+}
