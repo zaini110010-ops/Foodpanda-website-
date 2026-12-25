@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Restaurant preparing">
+  <circle cx="80" cy="80" r="78" fill="#FDE4EE"/>
+  <circle cx="60" cy="62" r="18" fill="#FFFFFF" stroke="#B0124F" stroke-width="4"/>
+  <circle cx="80" cy="50" r="22" fill="#FFFFFF" stroke="#B0124F" stroke-width="4"/>
+  <circle cx="100" cy="62" r="18" fill="#FFFFFF" stroke="#B0124F" stroke-width="4"/>
+  <rect x="50" y="68" width="60" height="18" rx="4" fill="#FFFFFF" stroke="#B0124F" stroke-width="4"/>
+  <ellipse cx="80" cy="116" rx="40" ry="9" fill="#2A0A17"/>
+  <rect x="40" y="110" width="80" height="8" rx="4" fill="#B0124F"/>
+</svg>

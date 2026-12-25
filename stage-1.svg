@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Order placed">
+  <circle cx="80" cy="80" r="78" fill="#FDE4EE"/>
+  <rect x="54" y="26" width="52" height="92" rx="10" fill="#B0124F"/>
+  <rect x="60" y="36" width="40" height="66" rx="4" fill="#FFF0F6"/>
+  <circle cx="80" cy="66" r="14" fill="#D70A70"/>
+  <path d="M73 66 L78 71 L88 61" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="68" y="90" width="24" height="5" rx="2.5" fill="#F7C6DA"/>
+</svg>
